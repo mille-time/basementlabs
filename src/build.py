@@ -126,7 +126,7 @@ def areas(a):
     return ('<section class="sec"><div class="in"><h2>' + ('Alles im Detail' if n else 'Mehr im Detail') + '</h2><p class="lead">Tipp auf einen Bereich, um ihn aufzuklappen.</p><div class="acc">' +
       ''.join(f'<details{" open" if i == 0 else ""}><summary><span><b>{t}</b><span>{x}</span></span></summary><dl>' + ''.join(f'<div><dt>{h}</dt><dd>{y}</dd></div>' for h, y in l) + '</dl></details>' for i, (t, x, l) in enumerate(a['areas'])) + '</div></div></section>')
 
-KONTAKT = '<p>Henry Milleville<br>Klettenberggürtel 56a<br>50939 Köln<br>Deutschland<br>E-Mail: <a href="mailto:nib@67z.eu">nib@67z.eu</a></p>'
+KONTAKT = '<p>Henry Milleville<br>Klettenberggürtel 56a<br>50939 Köln<br>Deutschland<br>E-Mail: <a href="mailto:info@basementlabs.eu">info@basementlabs.eu</a></p>'
 SITE_DS = ('<h1>Datenschutz</h1><p>Diese Seite verwendet keine Cookies und keine Analyse, und sie lädt nichts von fremden Servern nach.</p><p>Sie liegt bei GitHub Pages. GitHub verarbeitet zum Ausliefern technische Daten wie deine IP-Adresse.</p>'
   '<h2>Verantwortlich</h2>' + KONTAKT + '<h2>Datenschutz der Apps</h2><ul><li><a href="/nib/datenschutz.html">NIB Keyboard</a></li><li><a href="/fuel-and-load/datenschutz.html">Fuel &amp; Load</a></li><li>Löffelchen und NewsDeck: Die Erklärungen stehen hier, bevor die Apps erscheinen.</li></ul>')
 IMPR = '<h1>Impressum</h1><h2>Angaben gemäß § 5 DDG</h2>' + KONTAKT + '<h2>Hinweis</h2><p>Namen und Marken anderer Anbieter gehören ihren Inhabern. Die Apps von Basement Labs sind unabhängige Projekte.</p>'
